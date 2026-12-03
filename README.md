@@ -1,46 +1,17 @@
-# Личный проект «Кэт энерджи»
+# Cat Energy
 
-* Студент: [Рамиль Зарипов](https://up.htmlacademy.ru/adaptive/32/user/241042).
-* Наставник: [Евгения Подопригора](https://htmlacademy.ru/profile/id2387199).
-* Сайт: [Мой проект Кэт энерджи](https://zarram89.github.io/241042-cat-energy-32/).
+Cat Energy — адаптивный учебный сайт о функциональном питании для кошек. На главной можно познакомиться с программами питания и сравнить фотографии до и после. В каталоге представлены семь основных товаров, дополнительные позиции и форма подписки.
 
+[Live Demo](https://zarram89.github.io/241042-cat-energy-32/) · [Каталог](https://zarram89.github.io/241042-cat-energy-32/catalog.html) · [Галерея](docs/screenshots.md) · [Локальный запуск](docs/getting-started.md)
 
----
+[![Главная Cat Energy на широком экране с навигацией и упаковкой корма](docs/screenshots/home-desktop.webp)](docs/screenshots/home-desktop.webp)
 
-**Обратите внимание, что папка с вашими исходными файлами для работы над проектом — `source/`.**
+| Область | Технологии |
+| --- | --- |
+| Страницы и интерфейс | HTML, SCSS, БЭМ, CSS Grid, Flexbox, JavaScript |
+| Графика | `picture`, WebP, варианты 1x/2x, SVG-спрайт |
+| Сборка и публикация | Gulp 4, Sass, PostCSS, esbuild, GitHub Actions, GitHub Pages |
 
-_Не удаляйте и не обращайте внимание на файлы и папки:_<br>
-_`.github`, `.editorconfig`, `.eslintrc`, `.gitattributes`, `.gitignore`, `.linthtmlrc`, `.stylelintrc`, `.gulpfile.js`, `svgo.config.js` `package.json`, `package-lock.json`._
+Адаптивную вёрстку главной и каталога, навигацию и интерактивные элементы реализовал [Рамиль Зарипов](https://github.com/zarram89) на курсе [«HTML и CSS. Адаптивная вёрстка и автоматизация»](https://htmlacademy.ru/intensive/adaptive) HTML Academy. Академия предоставила стартовую сборку и учебные материалы. Наставник — [Евгения Подопригора](https://htmlacademy.ru/profile/id2387199). Происхождение и условия использования материалов указаны в [репозитории курса](https://github.com/htmlacademy-adaptive/241042-cat-energy-32) и [оригинальном README](docs/original-readme.md).
 
----
-
-### Памятка
-
-#### 1. Зарегистрируйтесь на Гитхабе
-
-Если у вас ещё нет аккаунта на [github.com](https://github.com/join), скорее зарегистрируйтесь.
-
-#### 2. Создайте форк
-
-[Откройте мастер-репозиторий](https://github.com/htmlacademy-adaptive/241042-cat-energy-32) и нажмите кнопку «Fork» в правом верхнем углу. Репозиторий из Академии будет скопирован в ваш аккаунт.
-
-<img width="800" alt="" src="https://user-images.githubusercontent.com/10909/60808133-3a7ace00-a190-11e9-9d29-401b02036a9c.jpg">
-
-Получится вот так:
-
-<img width="800" alt="" src="https://user-images.githubusercontent.com/10909/60808135-3a7ace00-a190-11e9-9a8d-7390b3784c65.jpg">
-
-#### 3. Клонируйте репозиторий на свой компьютер
-
-Будьте внимательны: нужно клонировать свой репозиторий (форк), а не репозиторий Академии.
-
-#### 4. Начинайте обучение!
-
----
-
-<a href="https://htmlacademy.ru/intensive/adaptive"><img align="left" width="50" height="50" alt="HTML Academy" src="https://up.htmlacademy.ru/static/img/intensive/adaptive/logo-for-github-2.png"></a>
-
-Репозиторий создан для обучения на профессиональном онлайн‑курсе «[HTML и CSS. Адаптивная вёрстка и автоматизация](https://htmlacademy.ru/intensive/adaptive)» от [HTML Academy](https://htmlacademy.ru).
-
-[check-image]: https://github.com/htmlacademy-adaptive/241042-cat-energy-32/workflows/Project%20check/badge.svg?branch=master
-[check-url]: https://github.com/htmlacademy-adaptive/241042-cat-energy-32/actions
+На мобильной главной кнопку меню можно обойти по прямой ссылке на каталог выше. Сравнение фотографий работает мышью. Ссылки подбора программы, заказа и просмотра всех товаров служат элементами учебной вёрстки. [Архитектура](docs/architecture.md) · [История разработки](docs/README.md) · [Результаты проверок](docs/verification.md) · [Исходный снимок](https://github.com/zarram89/241042-cat-energy-32/tree/d6e103c21a25bb504e2077d2a1d8274241bb7892)
